@@ -1,38 +1,38 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="392" viewBox="0 0 1200 392" fill="none">
-<g transform="translate(52,6)">
-  <rect width="522" height="176" rx="18" fill="#0d1117" stroke="#21262d" stroke-width="1.5"/>
-  <rect width="522" height="176" rx="18" fill="#60a5fa" fill-opacity="0.05"/>
-  <rect x="24" y="24" width="40" height="40" rx="11" fill="#60a5fa" fill-opacity="0.14" stroke="#60a5fa" stroke-opacity="0.4"/>
-  <text x="44" y="52" text-anchor="middle" font-family="'Segoe UI', 'Inter', 'Helvetica Neue', Arial, sans-serif" font-size="20">🎨</text>
-  <text x="78" y="43" font-family="'Segoe UI', 'Inter', 'Helvetica Neue', Arial, sans-serif" font-size="18" font-weight="700" fill="#f0f6fc">SkyMod</text>
-  <text x="78" y="61" font-family="'JetBrains Mono', 'SFMono-Regular', Consolas, monospace" font-size="11.5" fill="#60a5fa">JavaScript · Chrome MV3</text>
-  <text x="24" y="104" font-family="'Segoe UI', 'Inter', 'Helvetica Neue', Arial, sans-serif" font-size="13.5" fill="#a8b3c0">Custom theme, background, canvas animation and your own code</text><text x="24" y="124" font-family="'Segoe UI', 'Inter', 'Helvetica Neue', Arial, sans-serif" font-size="13.5" fill="#a8b3c0">right on the Skyeng / Skypro personal cabinet page. Chrome MV3,</text><text x="24" y="144" font-family="'Segoe UI', 'Inter', 'Helvetica Neue', Arial, sans-serif" font-size="13.5" fill="#a8b3c0">zero dependencies.</text>
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="352" viewBox="0 0 1200 352" fill="none">
+<g transform="translate(56,6)">
+  <rect x="0.5" y="0.5" width="521" height="160" fill="#0a0a0a" stroke="#30363d"/>
+  <rect x="1" y="1" width="520" height="26" fill="#0d0d0d"/>
+  <line x1="1" y1="27" x2="521" y2="27" stroke="#30363d"/>
+  <text x="14" y="18" font-family="'JetBrains Mono', 'Cascadia Code', 'SFMono-Regular', Consolas, 'DejaVu Sans Mono', monospace" font-size="11.5" fill="#8b949e">+ javascript · chrome mv3</text>
+  <text x="24" y="58" font-family="'JetBrains Mono', 'Cascadia Code', 'SFMono-Regular', Consolas, 'DejaVu Sans Mono', monospace" font-size="19" font-weight="700" fill="#e6edf3">SkyMod</text>
+  <line x1="24" y1="74" x2="498" y2="74" stroke="#30363d" stroke-dasharray="3 5"/>
+  <text x="24" y="100" font-family="'JetBrains Mono', 'Cascadia Code', 'SFMono-Regular', Consolas, 'DejaVu Sans Mono', monospace" font-size="12" fill="#8b949e">Custom theme, background, canvas animation and your own code</text><text x="24" y="119" font-family="'JetBrains Mono', 'Cascadia Code', 'SFMono-Regular', Consolas, 'DejaVu Sans Mono', monospace" font-size="12" fill="#8b949e">right on the Skyeng / Skypro personal cabinet page. Zero</text><text x="24" y="138" font-family="'JetBrains Mono', 'Cascadia Code', 'SFMono-Regular', Consolas, 'DejaVu Sans Mono', monospace" font-size="12" fill="#8b949e">dependencies.</text>
 </g>
-<g transform="translate(626,6)">
-  <rect width="522" height="176" rx="18" fill="#0d1117" stroke="#21262d" stroke-width="1.5"/>
-  <rect width="522" height="176" rx="18" fill="#f472b6" fill-opacity="0.05"/>
-  <rect x="24" y="24" width="40" height="40" rx="11" fill="#f472b6" fill-opacity="0.14" stroke="#f472b6" stroke-opacity="0.4"/>
-  <text x="44" y="52" text-anchor="middle" font-family="'Segoe UI', 'Inter', 'Helvetica Neue', Arial, sans-serif" font-size="20">⭐</text>
-  <text x="78" y="43" font-family="'Segoe UI', 'Inter', 'Helvetica Neue', Arial, sans-serif" font-size="18" font-weight="700" fill="#f0f6fc">SkyPlus</text>
-  <text x="78" y="61" font-family="'JetBrains Mono', 'SFMono-Regular', Consolas, monospace" font-size="11.5" fill="#f472b6">JavaScript · Chrome MV3</text>
-  <text x="24" y="104" font-family="'Segoe UI', 'Inter', 'Helvetica Neue', Arial, sans-serif" font-size="13.5" fill="#a8b3c0">Archived. Stats plates, Google Calendar integration and full UI</text><text x="24" y="124" font-family="'Segoe UI', 'Inter', 'Helvetica Neue', Arial, sans-serif" font-size="13.5" fill="#a8b3c0">customization for avatar.skyeng.ru.</text>
+<g transform="translate(622,6)">
+  <rect x="0.5" y="0.5" width="521" height="160" fill="#0a0a0a" stroke="#30363d"/>
+  <rect x="1" y="1" width="520" height="26" fill="#0d0d0d"/>
+  <line x1="1" y1="27" x2="521" y2="27" stroke="#30363d"/>
+  <text x="14" y="18" font-family="'JetBrains Mono', 'Cascadia Code', 'SFMono-Regular', Consolas, 'DejaVu Sans Mono', monospace" font-size="11.5" fill="#8b949e">+ javascript · chrome mv3 · archived</text>
+  <text x="24" y="58" font-family="'JetBrains Mono', 'Cascadia Code', 'SFMono-Regular', Consolas, 'DejaVu Sans Mono', monospace" font-size="19" font-weight="700" fill="#e6edf3">SkyPlus</text>
+  <line x1="24" y1="74" x2="498" y2="74" stroke="#30363d" stroke-dasharray="3 5"/>
+  <text x="24" y="100" font-family="'JetBrains Mono', 'Cascadia Code', 'SFMono-Regular', Consolas, 'DejaVu Sans Mono', monospace" font-size="12" fill="#8b949e">Stats plates, Google Calendar integration and full UI</text><text x="24" y="119" font-family="'JetBrains Mono', 'Cascadia Code', 'SFMono-Regular', Consolas, 'DejaVu Sans Mono', monospace" font-size="12" fill="#8b949e">customization for avatar.skyeng.ru.</text>
 </g>
-<g transform="translate(52,198)">
-  <rect width="522" height="176" rx="18" fill="#0d1117" stroke="#21262d" stroke-width="1.5"/>
-  <rect width="522" height="176" rx="18" fill="#34d399" fill-opacity="0.05"/>
-  <rect x="24" y="24" width="40" height="40" rx="11" fill="#34d399" fill-opacity="0.14" stroke="#34d399" stroke-opacity="0.4"/>
-  <text x="44" y="52" text-anchor="middle" font-family="'Segoe UI', 'Inter', 'Helvetica Neue', Arial, sans-serif" font-size="20">🎧</text>
-  <text x="78" y="43" font-family="'Segoe UI', 'Inter', 'Helvetica Neue', Arial, sans-serif" font-size="18" font-weight="700" fill="#f0f6fc">SoundCloudCrop</text>
-  <text x="78" y="61" font-family="'JetBrains Mono', 'SFMono-Regular', Consolas, monospace" font-size="11.5" fill="#34d399">HTML · Canvas</text>
-  <text x="24" y="104" font-family="'Segoe UI', 'Inter', 'Helvetica Neue', Arial, sans-serif" font-size="13.5" fill="#a8b3c0">Browser editor for cutting a seamless SoundCloud banner</text><text x="24" y="124" font-family="'Segoe UI', 'Inter', 'Helvetica Neue', Arial, sans-serif" font-size="13.5" fill="#a8b3c0">(2480×520) and avatar (1000×1000) with live preview. Runs</text><text x="24" y="144" font-family="'Segoe UI', 'Inter', 'Helvetica Neue', Arial, sans-serif" font-size="13.5" fill="#a8b3c0">locally on Canvas.</text>
+<g transform="translate(56,180)">
+  <rect x="0.5" y="0.5" width="521" height="160" fill="#0a0a0a" stroke="#30363d"/>
+  <rect x="1" y="1" width="520" height="26" fill="#0d0d0d"/>
+  <line x1="1" y1="27" x2="521" y2="27" stroke="#30363d"/>
+  <text x="14" y="18" font-family="'JetBrains Mono', 'Cascadia Code', 'SFMono-Regular', Consolas, 'DejaVu Sans Mono', monospace" font-size="11.5" fill="#8b949e">+ html · canvas</text>
+  <text x="24" y="58" font-family="'JetBrains Mono', 'Cascadia Code', 'SFMono-Regular', Consolas, 'DejaVu Sans Mono', monospace" font-size="19" font-weight="700" fill="#e6edf3">SoundCloudCrop</text>
+  <line x1="24" y1="74" x2="498" y2="74" stroke="#30363d" stroke-dasharray="3 5"/>
+  <text x="24" y="100" font-family="'JetBrains Mono', 'Cascadia Code', 'SFMono-Regular', Consolas, 'DejaVu Sans Mono', monospace" font-size="12" fill="#8b949e">Browser editor for cutting a seamless SoundCloud banner</text><text x="24" y="119" font-family="'JetBrains Mono', 'Cascadia Code', 'SFMono-Regular', Consolas, 'DejaVu Sans Mono', monospace" font-size="12" fill="#8b949e">(2480×520) and avatar (1000×1000) with live preview. Runs</text><text x="24" y="138" font-family="'JetBrains Mono', 'Cascadia Code', 'SFMono-Regular', Consolas, 'DejaVu Sans Mono', monospace" font-size="12" fill="#8b949e">locally.</text>
 </g>
-<g transform="translate(626,198)">
-  <rect width="522" height="176" rx="18" fill="#0d1117" stroke="#21262d" stroke-width="1.5"/>
-  <rect width="522" height="176" rx="18" fill="#fb7185" fill-opacity="0.05"/>
-  <rect x="24" y="24" width="40" height="40" rx="11" fill="#fb7185" fill-opacity="0.14" stroke="#fb7185" stroke-opacity="0.4"/>
-  <text x="44" y="52" text-anchor="middle" font-family="'Segoe UI', 'Inter', 'Helvetica Neue', Arial, sans-serif" font-size="20">🖼️</text>
-  <text x="78" y="43" font-family="'Segoe UI', 'Inter', 'Helvetica Neue', Arial, sans-serif" font-size="18" font-weight="700" fill="#f0f6fc">TTSD</text>
-  <text x="78" y="61" font-family="'JetBrains Mono', 'SFMono-Regular', Consolas, monospace" font-size="11.5" fill="#fb7185">JavaScript · Chrome MV3</text>
-  <text x="24" y="104" font-family="'Segoe UI', 'Inter', 'Helvetica Neue', Arial, sans-serif" font-size="13.5" fill="#a8b3c0">Lightweight Chrome extension that finds and downloads stickers</text><text x="24" y="124" font-family="'Segoe UI', 'Inter', 'Helvetica Neue', Arial, sans-serif" font-size="13.5" fill="#a8b3c0">from TikTok chats and images from comments in original quality.</text>
+<g transform="translate(622,180)">
+  <rect x="0.5" y="0.5" width="521" height="160" fill="#0a0a0a" stroke="#30363d"/>
+  <rect x="1" y="1" width="520" height="26" fill="#0d0d0d"/>
+  <line x1="1" y1="27" x2="521" y2="27" stroke="#30363d"/>
+  <text x="14" y="18" font-family="'JetBrains Mono', 'Cascadia Code', 'SFMono-Regular', Consolas, 'DejaVu Sans Mono', monospace" font-size="11.5" fill="#8b949e">+ javascript · chrome mv3</text>
+  <text x="24" y="58" font-family="'JetBrains Mono', 'Cascadia Code', 'SFMono-Regular', Consolas, 'DejaVu Sans Mono', monospace" font-size="19" font-weight="700" fill="#e6edf3">TTSD</text>
+  <line x1="24" y1="74" x2="498" y2="74" stroke="#30363d" stroke-dasharray="3 5"/>
+  <text x="24" y="100" font-family="'JetBrains Mono', 'Cascadia Code', 'SFMono-Regular', Consolas, 'DejaVu Sans Mono', monospace" font-size="12" fill="#8b949e">Lightweight Chrome extension that finds and downloads stickers</text><text x="24" y="119" font-family="'JetBrains Mono', 'Cascadia Code', 'SFMono-Regular', Consolas, 'DejaVu Sans Mono', monospace" font-size="12" fill="#8b949e">from TikTok chats and images from comments in original</text><text x="24" y="138" font-family="'JetBrains Mono', 'Cascadia Code', 'SFMono-Regular', Consolas, 'DejaVu Sans Mono', monospace" font-size="12" fill="#8b949e">quality.</text>
 </g>
 </svg>

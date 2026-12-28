@@ -38,9 +38,9 @@
 
 <br>
 
-[![TeleHypr](https://img.shields.io/badge/TeleHypr-22d3ee?style=flat-square&logo=telegram&logoColor=black)](https://github.com/sploofer1/TeleHypr)
-[![Sober Cookie Manager](https://img.shields.io/badge/Sober_Cookie_Manager-fb923c?style=flat-square&logo=rust&logoColor=black)](https://github.com/sploofer1/Sober-cookie-manager)
-[![Honey Stats](https://img.shields.io/badge/Honey_Stats-facc15?style=flat-square&logo=discord&logoColor=black)](https://github.com/sploofer1/revolution-macro-webhook-statistic)
-[![OpenCode](https://img.shields.io/badge/Built_with-OpenCode-c4b5fd?style=flat-square)](https://opencode.ai)
+[![TeleHypr](https://img.shields.io/badge/%5B%20TeleHypr%20%5D-0a0a0a?style=for-the-badge&labelColor=0a0a0a)](https://github.com/sploofer1/TeleHypr)
+[![Sober Cookie Manager](https://img.shields.io/badge/%5B%20Sober_Cookie_Manager%20%5D-0a0a0a?style=for-the-badge&labelColor=0a0a0a)](https://github.com/sploofer1/Sober-cookie-manager)
+[![Honey Stats](https://img.shields.io/badge/%5B%20Honey_Stats%20%5D-0a0a0a?style=for-the-badge&labelColor=0a0a0a)](https://github.com/sploofer1/revolution-macro-webhook-statistic)
+[![OpenCode](https://img.shields.io/badge/%5B%20OpenCode%20%5D-0a0a0a?style=for-the-badge&labelColor=0a0a0a)](https://opencode.ai)
 
 </div>
