@@ -1,7 +1,7 @@
 <div align="center">
 
 <a href="https://github.com/sploofer1">
-  <img src="assets/banner.svg" width="100%" alt="sploofer1 — Automation, Linux, Hyprland, Bots, Extensions">
+  <img src="assets/banner.svg?v=snake1" width="100%" alt="sploofer1 — Automation, Linux, Hyprland, Bots, Extensions">
 </a>
 
 <br>
@@ -9,22 +9,22 @@
 ## 🚀 Featured Projects
 
 <a href="https://github.com/sploofer1/TeleHypr">
-  <img src="assets/telehypr.svg" width="100%" alt="TeleHypr — Telegram remote control for Linux PC on Hyprland / Wayland">
+  <img src="assets/telehypr.svg?v=snake1" width="100%" alt="TeleHypr — Telegram remote control for Linux PC on Hyprland / Wayland">
 </a>
 
 <a href="https://github.com/sploofer1/Sober-cookie-manager">
-  <img src="assets/sober.svg" width="100%" alt="Sober Cookie Manager — multi-account manager for Roblox in Sober on Linux">
+  <img src="assets/sober.svg?v=snake1" width="100%" alt="Sober Cookie Manager — multi-account manager for Roblox in Sober on Linux">
 </a>
 
 <a href="https://github.com/sploofer1/revolution-macro-webhook-statistic">
-  <img src="assets/honey.svg" width="100%" alt="Honey Stats — honey farm statistics from Revolution macro webhooks">
+  <img src="assets/honey.svg?v=snake1" width="100%" alt="Honey Stats — honey farm statistics from Revolution macro webhooks">
 </a>
 
 <br>
 
 ## 🧰 More Projects
 
-<img src="assets/more.svg" width="100%" alt="SkyMod, SkyPlus, SoundCloudCrop, TTSD">
+<img src="assets/more.svg?v=snake1" width="100%" alt="SkyMod, SkyPlus, SoundCloudCrop, TTSD">
 
 <br>
 
