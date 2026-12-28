@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="600" height="176" viewBox="0 0 600 176" fill="none">
+<style>
+@keyframes dash { to { stroke-dashoffset: -40; } }
+.march { animation: dash 2.4s linear infinite; }
+@keyframes snake {
+  0% { stroke-dashoffset: 0; opacity: 0; }
+  80.01% { stroke-dashoffset: 0; opacity: 0; }
+  80.02% { stroke-dashoffset: 0; opacity: 1; }
+  84.99% { stroke-dashoffset: -1000; opacity: 1; }
+  85.0% { stroke-dashoffset: -1000; opacity: 0; }
+  100% { stroke-dashoffset: -1000; opacity: 0; }
+}
+.snake { animation: snake 20s linear infinite; }
+</style>
+<rect x="0.5" y="0.5" width="599" height="175" fill="#0a0a0a" stroke="#30363d"/>
+<rect x="1" y="1" width="598" height="27" fill="#0d0d0d"/>
+<line x1="1" y1="28" x2="599" y2="28" stroke="#30363d"/>
+<text x="14" y="19" font-family="'JetBrains Mono', 'Cascadia Code', 'SFMono-Regular', Consolas, 'DejaVu Sans Mono', monospace" font-size="11.5" fill="#8b949e">+ javascript · chrome mv3</text>
+<text x="586" y="19" text-anchor="end" font-family="'JetBrains Mono', 'Cascadia Code', 'SFMono-Regular', Consolas, 'DejaVu Sans Mono', monospace" font-size="11.5" fill="#8b949e">open repo -&gt;</text>
+<rect x="20" y="50" width="54" height="54" fill="#0d0d0d" stroke="#30363d"/>
+<image x="28" y="58" width="38" height="38" href="data:image/png;base64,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" preserveAspectRatio="xMidYMid meet"/>
+<text x="88" y="76" font-family="'JetBrains Mono', 'Cascadia Code', 'SFMono-Regular', Consolas, 'DejaVu Sans Mono', monospace" font-size="19" font-weight="700" fill="#e6edf3">SkyMod</text>
+<text x="88" y="96" font-family="'JetBrains Mono', 'Cascadia Code', 'SFMono-Regular', Consolas, 'DejaVu Sans Mono', monospace" font-size="11.5" fill="#484f58">~/projects/skymod</text>
+<line x1="24" y1="112" x2="576" y2="112" stroke="#30363d" stroke-dasharray="3 5" class="march"/>
+<text x="24" y="128" font-family="'JetBrains Mono', 'Cascadia Code', 'SFMono-Regular', Consolas, 'DejaVu Sans Mono', monospace" font-size="12" fill="#8b949e">Custom theme, background, canvas animation and your own code right on</text><text x="24" y="147" font-family="'JetBrains Mono', 'Cascadia Code', 'SFMono-Regular', Consolas, 'DejaVu Sans Mono', monospace" font-size="12" fill="#8b949e">the Skyeng / Skypro personal cabinet page. Zero dependencies.</text>
+<path class="snake" d="M 120 0 L 120 40 L 500 40 L 500 100 L 100 100 L 100 140 L 300 140 L 300 176" fill="none" stroke="#e6edf3" stroke-width="2.5" stroke-linecap="square" stroke-linejoin="miter" pathLength="1000" stroke-dasharray="45 1000"/>
+</svg>

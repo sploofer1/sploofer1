@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="600" height="176" viewBox="0 0 600 176" fill="none">
+<style>
+@keyframes dash { to { stroke-dashoffset: -40; } }
+.march { animation: dash 2.4s linear infinite; }
+@keyframes snake {
+  0% { stroke-dashoffset: 0; opacity: 0; }
+  85.01% { stroke-dashoffset: 0; opacity: 0; }
+  85.02% { stroke-dashoffset: 0; opacity: 1; }
+  89.99% { stroke-dashoffset: -1000; opacity: 1; }
+  90.0% { stroke-dashoffset: -1000; opacity: 0; }
+  100% { stroke-dashoffset: -1000; opacity: 0; }
+}
+.snake { animation: snake 20s linear infinite; }
+</style>
+<rect x="0.5" y="0.5" width="599" height="175" fill="#0a0a0a" stroke="#30363d"/>
+<rect x="1" y="1" width="598" height="27" fill="#0d0d0d"/>
+<line x1="1" y1="28" x2="599" y2="28" stroke="#30363d"/>
+<text x="14" y="19" font-family="'JetBrains Mono', 'Cascadia Code', 'SFMono-Regular', Consolas, 'DejaVu Sans Mono', monospace" font-size="11.5" fill="#8b949e">+ javascript · chrome mv3 · archived</text>
+<text x="586" y="19" text-anchor="end" font-family="'JetBrains Mono', 'Cascadia Code', 'SFMono-Regular', Consolas, 'DejaVu Sans Mono', monospace" font-size="11.5" fill="#8b949e">open repo -&gt;</text>
+<rect x="20" y="50" width="54" height="54" fill="#0d0d0d" stroke="#30363d"/>
+<image x="28" y="58" width="38" height="38" href="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAACgAAAAoCAYAAACM/rhtAAAExUlEQVR4nM2ZQUsjSRTHX3Wn20SjjkkUJaKosD2C6EEUcjCu6NwEQT+AtxWZT7ALu4dd2P0Ec9APIQQED8vCkhxy8hAjZlrQoCQqGh1h1Whiupd/mZJW3Ngdk515UHRbSb361Xuv6r2UjB6EEZFZfv8+GAxOd3V1UV9f34X5IPi85sIYMxljLJ1O+46Pjymbzf5FRH9bmZgFrsHv9/80MjLCQqGQfnBw0Kbr+nsLeL2EaZr2ube390s8HtcSiYR5fn7+OxHd8TUQkUREant7+x9zc3P7FxcXaiwW+yGfz39nGEb9qBh78u7xeHYnJiZWfT5fIRKJ9J+dnf1IRAX+rUAg8Mv8/PyXzc1NLZVKfZQkiQ9ijJVqCWWaJtcL/aVSiWAAvEuSJIu/BwcHP42Ojupra2ttuVzuV1gvNDw8rORyORVwsiyXGGPcdKZpyrVsRMSfV1dXMsTr9fK+m5sbkmXZwNxgAAuYwObq7u7+EAqFPq+srPwmSRLiTbi9LmIYBk1OTtL4+Dg1NjbS5eUlRaNRSiaTkqqqBhii0ejHpaWln3d3dz9InZ2dCjbE7e1tXzku6gLHGKO7uzuanZ2lhYUF8vl8pKoq4bRYXFykUChE+XxekmWZwAImsEnBYPAfXdc1rEy4ttIk1TRJkqhQKNDAwAC3HKx2f3/PYxL9cPHU1BT5/X70G+gHE9gkRVEKdi2AQK6mGYbBrdff308ul+tRHwTwxWKRWltbqaenh7+Lz8DmsnsIY6Ver/fJ8WBXAAGriOdLgn4s5lkfe1hOBQEQ4BAjMzMz/L0aSAisB0tifDmk+NPtdtPp6Snt7e3xuLQuwmXHrbDc9PQ0VyRc9F+WqCQYg9hTFIU3wGFToG9jY4PHosfj4W4W8qoFBSgGQSmAGxoaHkGdAkIHrJXJZKitrY2/x2IxOjo64gZ4vnDbswi3Am57e/tFd9gF3N/fp3Q6zXVh4YhNvItMYxVHZhATAA6Hq6qq3E1OdWBcU1PTY/yJ/pfEsZ/EBNZJqtEhxr3mgbqltFqJYwuKYwcNUo2LscFEzNUUUOTToaEhevfuHY9Hp5sEoaHrOu3s7Ly4a6sCtO4sWA4pS9M0x2ehyM1jY2O0urpKh4eH3JKVvGArk+DswxPKRLqCJZ0KDmToamlp4WcgjhvorCQVAUX+vL6+pvX1dZ7qMInTVGeaJs8YCAsILGZXj8vu2ZdMJimVSjmGY+Us1NHRQcvLy0/67YjtYwbBXW2R8BaxvYtfSkN2xFq4ViOOcrG1ynA6rljFWNuAophEHGFCJ8cLY4xvCJTzdQEUE6AexO+GtxSsVrG7SFsFa3NzM4XDYQ4qKuFqhJUraKQ6tDenOnF+4RxEDYhfZG+xoPmsYLVTT9qOwUgkwvPnW8QsFwqAy+VytgoGF67A7CiFaxKJBNVCFEWxBQc2V7FYVF9TKBThqqIWYpqmrfgDm5TNZps1TdPLRUDFzAIr1qKZFeDAABYwgU06OTkp4vLQ7XanywPrdyn4uvBrD7CACWxSJpP5Mx6Pvw+Hw58MwxC3rV8D0sDcYAALmMAGl8a3traKgUCggMvDUqkkC1fjAvP/aFR2LeYGA1jABLavdgVsFcRcpSvgb/4Snb7lf0P8C9iHr/8ipkZ4AAAAAElFTkSuQmCC" preserveAspectRatio="xMidYMid meet"/>
+<text x="88" y="76" font-family="'JetBrains Mono', 'Cascadia Code', 'SFMono-Regular', Consolas, 'DejaVu Sans Mono', monospace" font-size="19" font-weight="700" fill="#e6edf3">SkyPlus</text>
+<text x="88" y="96" font-family="'JetBrains Mono', 'Cascadia Code', 'SFMono-Regular', Consolas, 'DejaVu Sans Mono', monospace" font-size="11.5" fill="#484f58">~/projects/skyplus</text>
+<line x1="24" y1="112" x2="576" y2="112" stroke="#30363d" stroke-dasharray="3 5" class="march"/>
+<text x="24" y="128" font-family="'JetBrains Mono', 'Cascadia Code', 'SFMono-Regular', Consolas, 'DejaVu Sans Mono', monospace" font-size="12" fill="#8b949e">Stats plates, Google Calendar integration and full UI customization</text><text x="24" y="147" font-family="'JetBrains Mono', 'Cascadia Code', 'SFMono-Regular', Consolas, 'DejaVu Sans Mono', monospace" font-size="12" fill="#8b949e">for avatar.skyeng.ru.</text>
+<path class="snake" d="M 480 0 L 480 44 L 140 44 L 140 104 L 500 104 L 500 140 L 340 140 L 340 176" fill="none" stroke="#e6edf3" stroke-width="2.5" stroke-linecap="square" stroke-linejoin="miter" pathLength="1000" stroke-dasharray="45 1000"/>
+</svg>
