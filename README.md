@@ -1,7 +1,7 @@
 <div align="center">
 
 <a href="https://github.com/sploofer1">
-  <img src="assets/banner.svg?v=swap1" width="100%" alt="sploofer1 — Automation, Linux, Hyprland, Bots, Extensions">
+  <img src="assets/banner.svg?v=swap2" width="100%" alt="sploofer1 — Automation, Linux, Hyprland, Bots, Extensions">
 </a>
 
 <br>
@@ -9,15 +9,15 @@
 ## 🚀 Featured Projects
 
 <a href="https://github.com/sploofer1/TeleHypr">
-  <img src="assets/telehypr.svg?v=swap1" width="100%" alt="TeleHypr — Telegram remote control for Linux PC on Hyprland / Wayland">
+  <img src="assets/telehypr.svg?v=swap2" width="100%" alt="TeleHypr — Telegram remote control for Linux PC on Hyprland / Wayland">
 </a>
 
 <a href="https://github.com/sploofer1/Sober-cookie-manager">
-  <img src="assets/sober.svg?v=swap1" width="100%" alt="Sober Cookie Manager — multi-account manager for Roblox in Sober on Linux">
+  <img src="assets/sober.svg?v=swap2" width="100%" alt="Sober Cookie Manager — multi-account manager for Roblox in Sober on Linux">
 </a>
 
 <a href="https://github.com/sploofer1/SkyMod">
-  <img src="assets/skymod.svg?v=swap1" width="100%" alt="SkyMod — customization extension for Skyeng / Skypro">
+  <img src="assets/skymod.svg?v=swap2" width="100%" alt="SkyMod — customization extension for Skyeng / Skypro">
 </a>
 
 <br>
@@ -25,14 +25,14 @@
 ## 🧰 More Projects
 
 <a href="https://github.com/sploofer1/revolution-macro-webhook-statistic">
-  <img src="assets/honey.svg?v=swap1" width="48%" alt="Honey Stats — honey farm statistics from Revolution macro webhooks">
+  <img src="assets/honey.svg?v=swap2" width="48%" alt="Honey Stats — honey farm statistics from Revolution macro webhooks">
 </a> <a href="https://github.com/sploofer1/SkyPlus">
-  <img src="assets/skyplus.svg?v=swap1" width="48%" alt="SkyPlus — archived stats and UI extension for Skyeng">
+  <img src="assets/skyplus.svg?v=swap2" width="48%" alt="SkyPlus — archived stats and UI extension for Skyeng">
 </a>
 <a href="https://github.com/sploofer1/SoundCloudCrop">
-  <img src="assets/soundcloudcrop.svg?v=swap1" width="48%" alt="SoundCloudCrop — seamless SoundCloud banner and avatar cropper">
+  <img src="assets/soundcloudcrop.svg?v=swap2" width="48%" alt="SoundCloudCrop — seamless SoundCloud banner and avatar cropper">
 </a> <a href="https://github.com/sploofer1/TTSD">
-  <img src="assets/ttsd.svg?v=swap1" width="48%" alt="TTSD — TikTok sticker downloader">
+  <img src="assets/ttsd.svg?v=swap2" width="48%" alt="TTSD — TikTok sticker downloader">
 </a>
 
 <br>
